@@ -1,5 +1,5 @@
 import { useEffect, useRef, useCallback } from 'react'
-import maplibregl from 'maplibre-gl'
+import * as maplibregl from 'maplibre-gl'
 import type { GeoJSONSource, LngLatBounds, StyleSpecification } from 'maplibre-gl'
 import { createRoot } from 'react-dom/client'
 import { fetchHarborsForBbox } from '../lib/overpass'
