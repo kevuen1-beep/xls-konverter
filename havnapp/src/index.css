@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'maplibre-gl/dist/maplibre-gl.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0a1628;
+  color: #e8eaf0;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+.maplibregl-popup-content {
+  background: #0a1628 !important;
+  border: 1px solid #1e3a5f !important;
+  border-radius: 8px !important;
+  padding: 0 !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6) !important;
+  min-width: 240px;
+  max-width: 320px;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: #1e3a5f !important;
+}
+
+.maplibregl-popup-close-button {
+  color: #8a9ab0 !important;
+  font-size: 18px !important;
+  padding: 6px 10px !important;
+  top: 4px !important;
+  right: 4px !important;
+}
+
+.maplibregl-popup-close-button:hover {
+  color: #d4a843 !important;
+  background: transparent !important;
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(10, 22, 40, 0.8) !important;
+  color: #5a7090 !important;
+  font-size: 10px !important;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #0e7c7b !important;
+}
+
+.maplibregl-ctrl-group {
+  background: #0f2040 !important;
+  border: 1px solid #1e3a5f !important;
+  border-radius: 6px !important;
+}
+
+.maplibregl-ctrl-group button {
+  background: transparent !important;
+  color: #8a9ab0 !important;
+}
+
+.maplibregl-ctrl-group button:hover {
+  background: rgba(212, 168, 67, 0.1) !important;
+  color: #d4a843 !important;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #1e3a5f; border-radius: 2px; }
